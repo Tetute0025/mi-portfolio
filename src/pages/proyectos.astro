@@ -10,8 +10,7 @@ import Layout from "../layouts/Layout.astro";
     <p class="eyebrow">Mi trabajo y aprendizaje</p>
     <h1>Proyectos.</h1>
     <p class="lead">
-      Aquí iré reuniendo proyectos terminados, pruebas y experimentos. Cada tarjeta puede tener
-      una imagen, una explicación, las tecnologías utilizadas y un enlace al código o a una demo.
+      Proyectos reales de mi laboratorio, desarrollo y aprendizaje: desde redes y servicios propios hasta inteligencia artificial local.
     </p>
   </section>
 
@@ -23,7 +22,7 @@ import Layout from "../layouts/Layout.astro";
         <button class="filter-button" type="button" data-filter="homelab" aria-pressed="false">Homelab</button>
         <button class="filter-button" type="button" data-filter="python" aria-pressed="false">Programación</button>
       </div>
-      <span class="project-count" data-project-count>4 proyectos</span>
+      <span class="project-count" data-project-count>5 proyectos</span>
     </div>
 
     <div class="project-grid">
@@ -42,6 +41,11 @@ import Layout from "../layouts/Layout.astro";
             <a class="text-link" href="/servicios/">Ver servicios ↗</a>
           </div>
         </div>
+      </article>
+
+      <article class="project-card" data-project data-category="python" id="jarvis">
+        <div class="project-image"><img src="/images/code-placeholder.svg" alt="Ilustración de código en una terminal" loading="lazy" /></div>
+        <div class="project-card-body"><p class="card-kicker">Inteligencia artificial y sistemas</p><h3>Jarvis, asistente distribuido</h3><p>Un asistente propio que conecta modelos locales con un panel web, monitorización y agentes de escritorio. El reparto de cómputo y la voz siguen evolucionando.</p><ul class="tag-list" aria-label="Tecnologías"><li>Python</li><li>Ollama</li><li>Linux</li></ul><div class="project-card-footer"><span class="project-tag">En desarrollo</span><a class="text-link" href="/servicios/">Ver el homelab ↗</a></div></div>
       </article>
 
       <article class="project-card" data-project data-category="web" id="portfolio">
@@ -69,10 +73,10 @@ import Layout from "../layouts/Layout.astro";
         <div class="project-card-body">
           <p class="card-kicker">Programación</p>
           <h3>Scripts y automatización</h3>
-          <p>Pequeñas herramientas para resolver tareas repetitivas y experimentar con Python.</p>
+          <p>Automatizaciones para copias de seguridad, comprobación de integridad y tareas de administración.</p>
           <ul class="tag-list" aria-label="Tecnologías"><li>Python</li><li>CLI</li></ul>
           <div class="project-card-footer">
-            <span class="project-tag">Por desarrollar</span>
+            <span class="project-tag">En evolución</span>
             <span class="muted">Repositorio pendiente</span>
           </div>
         </div>
@@ -88,7 +92,7 @@ import Layout from "../layouts/Layout.astro";
           <p>Documentación de los experimentos de red, resolución de nombres y acceso privado.</p>
           <ul class="tag-list" aria-label="Tecnologías"><li>DNS</li><li>VLAN</li><li>Redes</li></ul>
           <div class="project-card-footer">
-            <span class="project-tag">Documentación pendiente</span>
+            <span class="project-tag">En evolución</span>
             <a class="text-link" href="/servicios/">Ver homelab ↗</a>
           </div>
         </div>
